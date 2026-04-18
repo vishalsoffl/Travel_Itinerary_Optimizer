@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Itinerary Optimizer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    
+    <!-- Flatpickr CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">Wander<span>Smart</span></h1>
+            <p class="subtitle">AI-Powered Travel Itinerary Optimizer</p>
+        </header>
+
+        <main class="main-content">
+            <aside class="sidebar glass-panel">
+                <h2>Trip Details</h2>
+                <form id="plan-form">
+                    <div class="form-group">
+                        <label for="city">Select City</label>
+                        <select id="city" required>
+                            <option value="" disabled selected>Loading cities...</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Total Budget (₹)</label>
+                        <input type="number" id="budget" min="500" placeholder="e.g. 15000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date-range">Select Trip Dates</label>
+                        <input type="text" id="date-range" placeholder="Select Start & End Date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="daily-hours">Hours per Day (e.g., 6, 8, 10)</label>
+                        <input type="number" id="daily-hours" min="1" max="24" placeholder="Enter hours per day" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Interests</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" name="interest" value="history" checked> History</label>
+                            <label class="checkbox-label"><input type="checkbox" name="nature" value="nature" checked> Nature</label>
+                            <label class="checkbox-label"><input type="checkbox" name="interest" value="spiritual"> Spiritual</label>
+                            <label class="checkbox-label"><input type="checkbox" name="interest" value="shopping"> Shopping</label>
+                            <label class="checkbox-label"><input type="checkbox" name="interest" value="food"> Food</label>
+                            <label class="checkbox-label"><input type="checkbox" name="interest" value="amusement"> Amusement 🎢</label>
+                            <label class="checkbox-label"><input type="checkbox" name="interest" value="adventure"> Adventure 🧗</label>
+                            <label class="checkbox-label"><input type="checkbox" name="interest" value="entertainment"> Entertainment 🎳</label>
+                            <label class="checkbox-label"><input type="checkbox" name="interest" value="leisure"> Leisure ☕</label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="primary-btn" id="generate-btn">
+                        <span>Generate Itinerary</span>
+                        <div class="loader" id="btn-loader"></div>
+                    </button>
+                </form>
+            </aside>
+
+            <section class="results-area" id="results-area">
+                <div class="empty-state" id="empty-state">
+                    <div class="empty-icon">🗺️</div>
+                    <h3>Ready to explore?</h3>
+                    <p>Enter your preferences and hit generate to see your optimized travel plan.</p>
+                </div>
+
+                <div class="content-wrapper hidden" id="content-wrapper">
+                    <div id="crowd-suggestion" class="crowd-suggestion glass-panel hidden">
+                        <!-- Suggestion will go here -->
+                    </div>
+
+                    <div class="map-container glass-panel">
+                        <h3>Interactive Route Map</h3>
+                        <div id="map"></div>
+                    </div>
+
+                    <div class="itinerary-container" id="itinerary-container">
+                        <!-- Itinerary cards will be injected here -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <!-- Flatpickr JS -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

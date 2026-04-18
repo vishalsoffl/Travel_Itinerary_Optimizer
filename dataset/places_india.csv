@@ -1,0 +1,442 @@
+id,name,city,category,latitude,longitude,avg_time_hours,cost,rating,description
+1,Wonderla Amusement Park,Bangalore,amusement,12.8343,77.401,3.0,1500,4.8,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+2,Wonderla Amusement Park,Kochi,amusement,10.0381,76.3533,3.0,1200,4.7,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+3,Wonderla Amusement Park,Hyderabad,amusement,17.2078,78.4719,3.0,1400,4.6,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+4,MGM Dizzee World,Chennai,amusement,12.8228,80.2443,3.0,1000,4.4,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+5,Queensland Amusement Park,Chennai,amusement,13.0232,80.0152,3.0,800,4.3,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+6,EsselWorld,Mumbai,amusement,19.2312,72.8058,3.0,1300,4.5,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+7,Imagicaa,Pune,amusement,18.8252,73.2755,3.0,2500,4.8,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+8,VGP Universal Kingdom,Chennai,amusement,12.9056,80.252,3.0,900,4.2,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+9,Snow World,Hyderabad,amusement,17.415,78.4842,3.0,600,4.3,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+10,Nicco Park,Kolkata,amusement,22.5714,88.4239,3.0,750,4.4,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+11,Smaaash Playzone,Mumbai,entertainment,19.0069,72.829,3.0,2000,4.6,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+12,Smaaash Playzone,Delhi,entertainment,28.5355,77.1554,3.0,2000,4.5,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+13,Kart Attack Go-Karting,Chennai,entertainment,12.8943,80.2263,3.0,500,4.4,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+14,Torq03 Go-Karting,Bangalore,entertainment,12.9663,77.7126,3.0,800,4.5,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+15,Phoenix Marketcity,Mumbai,shopping,19.0866,72.8885,3.0,3000,4.6,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+16,Phoenix Marketcity,Chennai,shopping,12.9918,80.2166,3.0,2500,4.7,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+17,Select Citywalk Mall,Delhi,shopping,28.5285,77.2188,3.0,4000,4.8,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+18,Lulu Mall,Kochi,shopping,10.0274,76.308,3.0,2000,4.8,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+19,Marine Drive Promenade,Mumbai,leisure,18.9439,72.8231,1.5,0,4.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+20,Cubbon Park,Bangalore,leisure,12.9779,77.5952,1.5,0,4.7,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+21,Taj Mahal,Agra,history,27.1751,78.0421,1.5,50,5.0,A magnificent historical landmark that offers a deep dive into the region's rich past.
+22,Red Fort,Delhi,history,28.6562,77.241,1.5,50,4.7,A magnificent historical landmark that offers a deep dive into the region's rich past.
+23,Gateway of India,Mumbai,history,18.922,72.8347,1.5,0,4.6,A magnificent historical landmark that offers a deep dive into the region's rich past.
+24,Delhi History Caves,Delhi,history,28.50795,77.32217,3.0,171,3.9,A magnificent historical landmark that offers a deep dive into the region's rich past.
+25,Delhi History Tomb,Delhi,history,28.68999,77.31337,1.5,23,4.6,A magnificent historical landmark that offers a deep dive into the region's rich past.
+26,Delhi History Memorial,Delhi,history,28.52007,77.08561,2.0,243,4.5,A magnificent historical landmark that offers a deep dive into the region's rich past.
+27,Delhi History Palace,Delhi,history,28.47144,77.17356,3.0,4,4.7,A magnificent historical landmark that offers a deep dive into the region's rich past.
+29,Delhi Nature Valley,Delhi,nature,28.51433,77.08153,5.0,163,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+30,Delhi Nature Lake,Delhi,nature,28.49021,77.20375,4.0,247,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+31,Delhi Nature Hill,Delhi,nature,28.7112,77.09155,7.0,273,4.0,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+32,Delhi Nature Forest Reserve,Delhi,nature,28.7182,77.212,7.0,189,4.1,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+34,Delhi Spiritual Math,Delhi,spiritual,28.56422,77.30301,1.5,119,4.9,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+35,Delhi Spiritual Ashram,Delhi,spiritual,28.71729,77.33736,2.0,80,4.3,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+36,Delhi Spiritual Mosque,Delhi,spiritual,28.57588,77.21792,3.0,65,4.4,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+38,Delhi Shopping Market,Delhi,shopping,28.62529,77.24031,3.5,6654,4.8,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+39,Delhi Shopping Bazaar,Delhi,shopping,28.56852,77.11154,5.0,1801,4.2,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+40,Delhi Shopping Boutique Alley,Delhi,shopping,28.68694,77.16476,6.0,5383,4.6,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+42,Delhi Food Bakery,Delhi,food,28.54437,77.13046,1.0,1315,4.1,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+43,Delhi Food Restaurant,Delhi,food,28.51012,77.1202,1.5,1448,4.8,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+44,Delhi Food Brewery,Delhi,food,28.6787,77.20216,3.0,258,4.3,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+45,Delhi Food Eatery,Delhi,food,28.71935,77.12112,2.0,626,3.8,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+48,Delhi Amusement Fun City,Delhi,amusement,28.58873,77.1035,3.5,1577,4.4,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+49,Delhi Amusement Theme Park,Delhi,amusement,28.69341,77.10632,3.5,1070,4.9,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+50,Delhi Amusement Snow World,Delhi,amusement,28.46624,77.34738,5.0,700,3.8,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+53,Delhi Adventure Safari,Delhi,adventure,28.68903,77.30591,5.0,2347,4.1,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+55,Delhi Adventure Camp,Delhi,adventure,28.75105,77.29612,4.0,908,4.2,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+56,Delhi Adventure Go-Karting Track,Delhi,adventure,28.51522,77.26289,4.0,2498,4.1,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+57,Delhi Adventure Bungee Jump,Delhi,adventure,28.51218,77.23076,3.0,1653,3.9,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+58,Delhi Entertainment VR Arena,Delhi,entertainment,28.49029,77.06908,7.0,2536,4.9,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+60,Delhi Entertainment Go-Karting,Delhi,entertainment,28.71191,77.06272,6.0,946,4.0,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+61,Delhi Entertainment Mystery Escape Room,Delhi,entertainment,28.69088,77.07901,4.0,1494,4.5,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+62,Delhi Entertainment Playzone,Delhi,entertainment,28.60999,77.12673,3.0,1141,4.4,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+63,Delhi Entertainment Gaming Arcade,Delhi,entertainment,28.68011,77.17659,6.0,671,4.9,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+64,Delhi Leisure Drive-in Cinema,Delhi,leisure,28.74137,77.1773,4.0,8,4.2,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+65,Delhi Leisure City Park,Delhi,leisure,28.55729,77.26584,3.0,175,4.2,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+66,Delhi Leisure Hangout Cafe,Delhi,leisure,28.61135,77.07602,3.0,278,4.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+68,Delhi Leisure Marina,Delhi,leisure,28.46778,77.24091,5.0,35,4.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+69,Mumbai History Fort,Mumbai,history,19.01218,72.94987,1.0,134,4.2,A magnificent historical landmark that offers a deep dive into the region's rich past.
+70,Mumbai History Estate,Mumbai,history,18.94931,72.85223,5.0,230,4.2,A magnificent historical landmark that offers a deep dive into the region's rich past.
+71,Mumbai History Tomb,Mumbai,history,19.01666,72.80907,1.0,41,4.2,A magnificent historical landmark that offers a deep dive into the region's rich past.
+72,Mumbai History Memorial,Mumbai,history,19.00716,72.80115,1.5,126,4.7,A magnificent historical landmark that offers a deep dive into the region's rich past.
+74,Mumbai History Caves,Mumbai,history,19.13255,72.93852,2.0,153,4.8,A magnificent historical landmark that offers a deep dive into the region's rich past.
+75,Mumbai Nature Hill,Mumbai,nature,19.02855,72.7418,5.0,89,4.4,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+76,Mumbai Nature Lake,Mumbai,nature,19.11691,72.79187,7.0,93,4.0,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+77,Mumbai Nature Forest Reserve,Mumbai,nature,19.02229,72.84704,3.5,219,4.7,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+78,Mumbai Nature Sunset Point,Mumbai,nature,19.07026,72.85093,6.0,66,4.1,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+79,Mumbai Spiritual Math,Mumbai,spiritual,19.13346,72.8782,1.5,176,4.6,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+80,Mumbai Spiritual Church,Mumbai,spiritual,18.95222,73.00783,5.0,49,4.2,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+81,Mumbai Spiritual Shrine,Mumbai,spiritual,19.15611,72.88863,1.0,237,4.9,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+82,Mumbai Spiritual Ashram,Mumbai,spiritual,19.07206,72.74186,3.0,298,4.2,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+83,Mumbai Shopping Chowk,Mumbai,shopping,19.08817,72.95528,3.5,4550,4.0,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+84,Mumbai Shopping Market,Mumbai,shopping,19.07642,72.92922,3.0,7994,3.9,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+85,Mumbai Shopping Bazaar,Mumbai,shopping,18.99866,72.82218,6.0,1962,4.2,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+87,Mumbai Shopping Mall,Mumbai,shopping,19.19432,72.80689,5.0,6010,4.3,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+88,Mumbai Shopping Street,Mumbai,shopping,18.9825,72.97804,3.5,5238,4.1,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+89,Mumbai Food Food Street,Mumbai,food,19.03655,72.76812,1.5,1482,3.8,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+90,Mumbai Food Bakery,Mumbai,food,19.17851,72.79562,2.0,1388,4.7,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+92,Mumbai Food Eatery,Mumbai,food,19.04892,72.89389,1.5,790,4.4,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+93,Mumbai Food Restaurant,Mumbai,food,19.09451,72.93957,3.0,563,4.1,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+94,Mumbai Food Bistro,Mumbai,food,19.1346,72.9314,3.0,2112,4.8,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+95,Mumbai Amusement Wonderland,Mumbai,amusement,18.98404,72.95719,5.0,2299,3.9,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+96,Mumbai Amusement Water Park,Mumbai,amusement,19.11396,72.83672,3.5,2776,4.8,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+97,Mumbai Amusement Theme Park,Mumbai,amusement,18.94969,72.96943,5.0,1979,4.5,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+99,Mumbai Adventure Bungee Jump,Mumbai,adventure,19.12194,72.92343,5.0,1724,4.5,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+101,Mumbai Adventure Camp,Mumbai,adventure,18.97434,72.96103,3.5,798,3.9,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+102,Mumbai Adventure Zip Line,Mumbai,adventure,19.18141,72.83858,4.0,2357,4.2,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+103,Mumbai Entertainment Mystery Escape Room,Mumbai,entertainment,18.96817,72.96254,3.0,793,4.5,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+104,Mumbai Entertainment VR Arena,Mumbai,entertainment,19.12536,73.02395,5.0,1539,4.3,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+105,Mumbai Entertainment Trampoline Park,Mumbai,entertainment,19.09542,72.77168,7.0,2223,4.7,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+106,Mumbai Entertainment Laser Tag,Mumbai,entertainment,19.12461,72.94275,4.0,516,4.9,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+108,Mumbai Leisure City Park,Mumbai,leisure,19.19502,72.88703,1.5,275,4.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+109,Mumbai Leisure Hangout Cafe,Mumbai,leisure,19.08249,72.74583,4.0,285,4.4,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+110,Mumbai Leisure Rooftop Lounge,Mumbai,leisure,18.94846,72.76281,1.0,107,5.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+111,Mumbai Leisure Marina,Mumbai,leisure,18.96432,72.76257,1.0,125,4.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+112,Chennai History Ruins,Chennai,history,12.98136,80.20203,3.0,287,4.1,A magnificent historical landmark that offers a deep dive into the region's rich past.
+113,Chennai History Palace,Chennai,history,13.17152,80.39845,5.0,89,4.9,A magnificent historical landmark that offers a deep dive into the region's rich past.
+114,Chennai History Heritage Village,Chennai,history,13.209,80.22829,4.0,107,4.1,A magnificent historical landmark that offers a deep dive into the region's rich past.
+115,Chennai History Fort,Chennai,history,13.07024,80.33678,1.5,95,4.5,A magnificent historical landmark that offers a deep dive into the region's rich past.
+116,Chennai History Caves,Chennai,history,13.02475,80.17288,2.0,95,4.4,A magnificent historical landmark that offers a deep dive into the region's rich past.
+117,Chennai Nature Waterfall,Chennai,nature,13.13804,80.19868,6.0,189,4.4,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+118,Chennai Nature Valley,Chennai,nature,13.06965,80.21724,5.0,0,4.0,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+119,Chennai Nature Lake,Chennai,nature,13.02972,80.33361,4.0,175,4.4,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+120,Chennai Nature Sunset Point,Chennai,nature,12.95844,80.33576,6.0,62,4.6,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+121,Chennai Nature Hill,Chennai,nature,13.02919,80.4124,4.0,179,4.3,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+122,Chennai Nature Beach,Chennai,nature,13.16418,80.27935,6.0,222,4.3,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+123,Chennai Spiritual Mosque,Chennai,spiritual,13.19231,80.19433,1.0,275,4.6,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+124,Chennai Spiritual Ashram,Chennai,spiritual,13.21986,80.38247,2.0,23,4.2,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+125,Chennai Spiritual Shrine,Chennai,spiritual,13.1453,80.25038,3.0,213,4.4,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+126,Chennai Spiritual Math,Chennai,spiritual,12.99343,80.26625,4.0,245,4.7,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+129,Chennai Shopping Chowk,Chennai,shopping,13.16212,80.15688,3.0,2835,4.1,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+130,Chennai Shopping Haat,Chennai,shopping,13.1898,80.38213,4.0,1028,4.2,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+131,Chennai Shopping Mall,Chennai,shopping,13.02765,80.27084,7.0,1223,4.8,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+132,Chennai Shopping Street,Chennai,shopping,13.18991,80.22783,6.0,4983,4.5,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+133,Chennai Shopping Plaza,Chennai,shopping,13.0742,80.35241,7.0,2947,4.8,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+134,Chennai Food Cafe,Chennai,food,13.07844,80.20221,4.0,518,4.3,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+135,Chennai Food Eatery,Chennai,food,13.18376,80.1792,1.0,1018,4.3,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+136,Chennai Food Bistro,Chennai,food,13.01728,80.27598,1.0,2500,3.9,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+137,Chennai Food Restaurant,Chennai,food,12.96953,80.24267,5.0,1168,4.4,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+139,Chennai Amusement Fun City,Chennai,amusement,13.07872,80.17809,7.0,1163,4.4,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+140,Chennai Amusement Snow World,Chennai,amusement,12.96144,80.20936,4.0,767,4.1,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+141,Chennai Amusement Water Park,Chennai,amusement,13.21161,80.24951,5.0,879,4.7,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+144,Chennai Amusement Wonderland,Chennai,amusement,13.10149,80.40021,4.0,2629,3.9,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+145,Chennai Adventure Camp,Chennai,adventure,13.08301,80.20392,3.5,1508,3.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+146,Chennai Adventure Go-Karting Track,Chennai,adventure,13.05836,80.20206,6.0,2301,4.1,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+147,Chennai Adventure Scuba Diving Club,Chennai,adventure,13.09268,80.25786,3.5,874,4.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+150,Chennai Entertainment Bowling Alley,Chennai,entertainment,13.04759,80.35893,3.5,1774,4.1,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+152,Chennai Entertainment Go-Karting,Chennai,entertainment,12.9919,80.2529,7.0,2611,4.1,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+153,Chennai Entertainment Mystery Escape Room,Chennai,entertainment,13.22613,80.16248,3.5,1162,4.7,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+154,Chennai Entertainment Laser Tag,Chennai,entertainment,13.06661,80.24593,3.5,1604,4.0,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+155,Chennai Entertainment Gaming Arcade,Chennai,entertainment,12.93287,80.13125,6.0,2610,4.6,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+156,Chennai Leisure Cultural Center,Chennai,leisure,12.9535,80.20889,1.5,259,4.3,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+157,Chennai Leisure Marina,Chennai,leisure,13.01919,80.19616,4.0,294,3.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+158,Chennai Leisure Hangout Cafe,Chennai,leisure,13.17152,80.36631,3.0,112,4.8,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+161,Bangalore History Ruins,Bangalore,history,12.97838,77.6381,5.0,282,4.6,A magnificent historical landmark that offers a deep dive into the region's rich past.
+162,Bangalore History Estate,Bangalore,history,13.04697,77.69038,4.0,197,4.2,A magnificent historical landmark that offers a deep dive into the region's rich past.
+163,Bangalore History Heritage Village,Bangalore,history,13.10613,77.46272,5.0,7,4.8,A magnificent historical landmark that offers a deep dive into the region's rich past.
+165,Bangalore Nature Bird Sanctuary,Bangalore,nature,12.92129,77.54647,3.0,108,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+166,Bangalore Nature Sunset Point,Bangalore,nature,13.06331,77.53781,3.0,93,4.2,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+168,Bangalore Nature Botanical Garden,Bangalore,nature,13.00754,77.73565,6.0,279,4.2,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+169,Bangalore Spiritual Church,Bangalore,spiritual,13.03182,77.545,1.0,200,4.8,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+170,Bangalore Spiritual Shrine,Bangalore,spiritual,13.02402,77.62309,4.0,175,4.2,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+172,Bangalore Spiritual Gurudwara,Bangalore,spiritual,12.83025,77.74082,3.0,154,4.0,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+174,Bangalore Shopping Market,Bangalore,shopping,13.02979,77.69667,7.0,4082,4.4,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+175,Bangalore Shopping Street,Bangalore,shopping,12.86114,77.68907,5.0,2071,4.1,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+177,Bangalore Shopping Mall,Bangalore,shopping,13.10117,77.57111,7.0,7474,4.0,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+178,Bangalore Food Dhaba,Bangalore,food,12.89983,77.71442,4.0,1706,4.3,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+180,Bangalore Food Restaurant,Bangalore,food,13.09978,77.65467,5.0,1550,3.9,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+181,Bangalore Food Bistro,Bangalore,food,13.09963,77.49662,1.0,2363,4.9,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+182,Bangalore Food Eatery,Bangalore,food,12.93332,77.55546,5.0,523,4.2,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+183,Bangalore Amusement Snow World,Bangalore,amusement,13.02274,77.65533,4.0,529,4.8,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+185,Bangalore Amusement Wonderland,Bangalore,amusement,13.08304,77.70771,7.0,811,4.4,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+186,Bangalore Amusement Theme Park,Bangalore,amusement,12.93169,77.68688,3.0,1932,4.0,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+187,Bangalore Adventure Go-Karting Track,Bangalore,adventure,12.97499,77.51263,5.0,1542,4.7,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+189,Bangalore Adventure Bungee Jump,Bangalore,adventure,12.91705,77.73024,3.0,2841,4.5,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+190,Bangalore Adventure Camp,Bangalore,adventure,12.83926,77.58398,6.0,1575,4.1,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+191,Bangalore Entertainment Bowling Alley,Bangalore,entertainment,12.90225,77.669,3.0,2123,4.0,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+192,Bangalore Entertainment Playzone,Bangalore,entertainment,12.99483,77.52426,3.5,1669,4.3,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+193,Bangalore Entertainment Mystery Escape Room,Bangalore,entertainment,13.02479,77.59665,7.0,1067,4.4,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+194,Bangalore Entertainment Gaming Arcade,Bangalore,entertainment,13.05466,77.65096,3.0,1843,4.0,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+196,Bangalore Leisure Drive-in Cinema,Bangalore,leisure,13.08752,77.46612,1.0,212,4.5,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+197,Bangalore Leisure Rooftop Lounge,Bangalore,leisure,13.02798,77.49027,3.0,42,4.6,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+198,Bangalore Leisure Promenade,Bangalore,leisure,13.0295,77.49135,4.0,74,4.4,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+199,Bangalore Leisure Hangout Cafe,Bangalore,leisure,12.99835,77.62483,2.0,6,4.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+201,Bangalore Leisure Marina,Bangalore,leisure,12.92027,77.63183,1.5,102,3.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+202,Kolkata History Estate,Kolkata,history,22.6353,88.45124,2.0,238,4.5,A magnificent historical landmark that offers a deep dive into the region's rich past.
+203,Kolkata History Palace,Kolkata,history,22.5973,88.3395,3.0,18,4.7,A magnificent historical landmark that offers a deep dive into the region's rich past.
+204,Kolkata History Tomb,Kolkata,history,22.7055,88.23973,3.0,132,4.1,A magnificent historical landmark that offers a deep dive into the region's rich past.
+205,Kolkata History Caves,Kolkata,history,22.71007,88.50232,2.0,238,4.5,A magnificent historical landmark that offers a deep dive into the region's rich past.
+206,Kolkata History Gateway,Kolkata,history,22.45674,88.39672,4.0,8,4.1,A magnificent historical landmark that offers a deep dive into the region's rich past.
+207,Kolkata Nature Sunset Point,Kolkata,nature,22.42448,88.26191,4.0,176,4.6,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+208,Kolkata Nature Waterfall,Kolkata,nature,22.52097,88.41985,7.0,126,5.0,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+209,Kolkata Nature Hill,Kolkata,nature,22.53996,88.25828,7.0,292,4.7,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+210,Kolkata Nature National Park,Kolkata,nature,22.61503,88.48622,6.0,134,4.0,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+212,Kolkata Spiritual Temple,Kolkata,spiritual,22.61572,88.4219,3.0,88,4.4,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+213,Kolkata Spiritual Church,Kolkata,spiritual,22.47098,88.21834,5.0,237,4.7,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+214,Kolkata Spiritual Ashram,Kolkata,spiritual,22.48384,88.40118,1.0,74,3.8,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+215,Kolkata Spiritual Math,Kolkata,spiritual,22.66958,88.22575,5.0,53,4.6,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+218,Kolkata Shopping Street,Kolkata,shopping,22.61463,88.41139,3.5,5066,4.2,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+219,Kolkata Shopping Haat,Kolkata,shopping,22.44178,88.46546,3.0,5536,4.5,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+220,Kolkata Shopping Bazaar,Kolkata,shopping,22.65858,88.50127,7.0,5884,5.0,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+221,Kolkata Shopping Market,Kolkata,shopping,22.67785,88.40544,6.0,7320,4.4,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+224,Kolkata Food Eatery,Kolkata,food,22.69886,88.28844,5.0,500,4.6,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+225,Kolkata Food Dhaba,Kolkata,food,22.6343,88.38617,3.0,1940,4.4,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+226,Kolkata Food Food Street,Kolkata,food,22.61189,88.46241,4.0,2460,4.2,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+227,Kolkata Food Bistro,Kolkata,food,22.55366,88.46195,1.5,628,4.5,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+228,Kolkata Amusement Wonderland,Kolkata,amusement,22.50339,88.44039,7.0,2253,4.6,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+229,Kolkata Amusement Snow World,Kolkata,amusement,22.7015,88.41062,4.0,873,4.4,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+232,Kolkata Amusement Theme Park,Kolkata,amusement,22.70886,88.321,7.0,2976,3.9,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+234,Kolkata Adventure Bungee Jump,Kolkata,adventure,22.69098,88.49277,3.0,2342,4.5,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+235,Kolkata Adventure Safari,Kolkata,adventure,22.60758,88.43403,7.0,1485,4.0,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+236,Kolkata Adventure Paragliding Spot,Kolkata,adventure,22.71788,88.48216,7.0,1870,4.1,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+237,Kolkata Adventure Scuba Diving Club,Kolkata,adventure,22.493,88.31661,6.0,1812,4.6,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+238,Kolkata Adventure Zip Line,Kolkata,adventure,22.59148,88.40297,6.0,554,3.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+239,Kolkata Entertainment Mystery Escape Room,Kolkata,entertainment,22.43213,88.39304,4.0,2860,4.6,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+240,Kolkata Entertainment Playzone,Kolkata,entertainment,22.53075,88.39654,3.0,1445,3.9,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+242,Kolkata Entertainment Go-Karting,Kolkata,entertainment,22.62138,88.39201,3.5,1238,4.1,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+243,Kolkata Entertainment Gaming Arcade,Kolkata,entertainment,22.56009,88.2294,6.0,2054,4.6,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+244,Kolkata Leisure Rooftop Lounge,Kolkata,leisure,22.65296,88.2403,3.0,88,4.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+245,Kolkata Leisure Hangout Cafe,Kolkata,leisure,22.52117,88.35347,4.0,133,4.8,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+246,Kolkata Leisure Drive-in Cinema,Kolkata,leisure,22.43866,88.45365,3.0,241,4.6,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+247,Kolkata Leisure Marina,Kolkata,leisure,22.61188,88.39079,3.0,34,4.5,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+248,Kolkata Leisure City Park,Kolkata,leisure,22.47987,88.21397,5.0,74,4.8,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+249,Kolkata Leisure Cultural Center,Kolkata,leisure,22.59305,88.44714,3.0,176,4.5,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+250,Jaipur History Estate,Jaipur,history,26.86175,75.7524,4.0,53,4.7,A magnificent historical landmark that offers a deep dive into the region's rich past.
+251,Jaipur History Monument,Jaipur,history,26.79145,75.92585,4.0,24,5.0,A magnificent historical landmark that offers a deep dive into the region's rich past.
+252,Jaipur History Fort,Jaipur,history,26.92782,75.91512,3.0,115,4.8,A magnificent historical landmark that offers a deep dive into the region's rich past.
+253,Jaipur History Ruins,Jaipur,history,26.8803,75.92956,3.0,251,4.6,A magnificent historical landmark that offers a deep dive into the region's rich past.
+254,Jaipur History Museum,Jaipur,history,26.87328,75.9226,2.0,92,4.6,A magnificent historical landmark that offers a deep dive into the region's rich past.
+255,Jaipur History Palace,Jaipur,history,26.79968,75.79857,5.0,59,4.8,A magnificent historical landmark that offers a deep dive into the region's rich past.
+256,Jaipur Nature Sunset Point,Jaipur,nature,26.76705,75.76224,7.0,196,4.4,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+257,Jaipur Nature Hill,Jaipur,nature,26.78582,75.75058,6.0,20,4.2,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+258,Jaipur Nature National Park,Jaipur,nature,26.86502,75.89656,3.0,151,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+259,Jaipur Nature Bird Sanctuary,Jaipur,nature,26.90567,75.77276,3.5,108,5.0,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+260,Jaipur Spiritual Mosque,Jaipur,spiritual,27.02515,75.6426,1.0,26,4.7,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+261,Jaipur Spiritual Ashram,Jaipur,spiritual,26.92205,75.8636,5.0,172,4.0,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+262,Jaipur Spiritual Math,Jaipur,spiritual,27.04382,75.90068,3.0,177,4.0,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+263,Jaipur Spiritual Gurudwara,Jaipur,spiritual,27.03652,75.64253,5.0,74,4.4,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+264,Jaipur Spiritual Pagoda,Jaipur,spiritual,26.89387,75.78118,2.0,265,4.8,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+265,Jaipur Spiritual Temple,Jaipur,spiritual,26.79484,75.77488,1.5,251,4.6,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+266,Jaipur Shopping Haat,Jaipur,shopping,27.01183,75.73998,6.0,7495,4.2,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+267,Jaipur Shopping Arcade,Jaipur,shopping,26.8134,75.85142,6.0,6744,5.0,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+268,Jaipur Shopping Bazaar,Jaipur,shopping,26.98785,75.86502,3.0,1727,4.5,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+270,Jaipur Shopping Boutique Alley,Jaipur,shopping,26.77015,75.74165,3.0,2035,4.2,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+272,Jaipur Food Brewery,Jaipur,food,26.87499,75.89331,1.0,296,4.0,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+275,Jaipur Food Restaurant,Jaipur,food,26.86659,75.68655,1.5,1992,3.8,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+276,Jaipur Food Bistro,Jaipur,food,26.80183,75.65197,2.0,984,4.2,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+278,Jaipur Amusement Theme Park,Jaipur,amusement,26.98605,75.73933,4.0,2172,4.8,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+279,Jaipur Amusement Snow World,Jaipur,amusement,26.98721,75.86961,6.0,673,4.3,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+280,Jaipur Amusement Water Park,Jaipur,amusement,26.82548,75.75859,6.0,517,4.9,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+281,Jaipur Amusement Wonderland,Jaipur,amusement,26.85934,75.90572,4.0,833,4.9,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+284,Jaipur Adventure Bungee Jump,Jaipur,adventure,26.94392,75.6733,3.5,1454,4.7,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+285,Jaipur Adventure Zip Line,Jaipur,adventure,27.02403,75.85193,6.0,1468,4.0,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+286,Jaipur Adventure Paragliding Spot,Jaipur,adventure,26.81087,75.87691,7.0,1056,3.9,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+287,Jaipur Adventure Go-Karting Track,Jaipur,adventure,26.83303,75.7396,4.0,2094,4.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+288,Jaipur Entertainment Playzone,Jaipur,entertainment,26.77485,75.85057,4.0,2139,4.9,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+289,Jaipur Entertainment Go-Karting,Jaipur,entertainment,26.98073,75.72887,6.0,2022,4.0,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+291,Jaipur Entertainment Gaming Arcade,Jaipur,entertainment,26.88647,75.73945,3.0,1206,4.6,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+292,Jaipur Leisure Rooftop Lounge,Jaipur,leisure,26.80587,75.7199,1.0,143,4.3,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+293,Jaipur Leisure Hangout Cafe,Jaipur,leisure,26.97365,75.66808,2.0,56,5.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+294,Jaipur Leisure Marina,Jaipur,leisure,26.7759,75.79527,5.0,272,4.1,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+295,Jaipur Leisure Cultural Center,Jaipur,leisure,26.86048,75.8886,2.0,208,5.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+296,Agra History Caves,Agra,history,27.04939,78.07403,5.0,225,4.5,A magnificent historical landmark that offers a deep dive into the region's rich past.
+297,Agra History Museum,Agra,history,27.24192,77.91107,2.0,279,4.1,A magnificent historical landmark that offers a deep dive into the region's rich past.
+298,Agra History Heritage Village,Agra,history,27.06905,78.11555,4.0,80,4.5,A magnificent historical landmark that offers a deep dive into the region's rich past.
+299,Agra History Tomb,Agra,history,27.16117,78.11075,1.5,233,4.2,A magnificent historical landmark that offers a deep dive into the region's rich past.
+301,Agra Nature Waterfall,Agra,nature,27.13333,77.95154,3.0,219,3.8,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+302,Agra Nature Botanical Garden,Agra,nature,27.18728,77.92044,6.0,178,4.2,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+303,Agra Nature Lake,Agra,nature,27.282,77.9908,3.5,138,4.1,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+304,Agra Nature Bird Sanctuary,Agra,nature,27.11336,77.91229,3.0,197,4.8,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+305,Agra Spiritual Math,Agra,spiritual,27.04264,77.91627,3.0,27,4.7,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+307,Agra Spiritual Temple,Agra,spiritual,27.28462,77.95601,4.0,300,4.0,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+308,Agra Spiritual Mosque,Agra,spiritual,27.21565,77.96612,1.5,30,4.8,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+311,Agra Shopping Haat,Agra,shopping,27.06505,77.89857,3.0,3381,4.4,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+312,Agra Shopping Arcade,Agra,shopping,27.30996,78.02261,5.0,4215,4.6,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+313,Agra Shopping Plaza,Agra,shopping,27.28803,77.87754,4.0,4285,4.6,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+314,Agra Shopping Bazaar,Agra,shopping,27.26429,77.90695,5.0,4917,3.9,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+315,Agra Shopping Street,Agra,shopping,27.10316,78.07241,3.5,5520,4.7,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+316,Agra Food Dhaba,Agra,food,27.17789,78.11826,1.0,766,4.3,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+318,Agra Food Eatery,Agra,food,27.23608,78.0673,1.0,836,4.1,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+319,Agra Food Bistro,Agra,food,27.31041,78.10598,5.0,465,4.2,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+320,Agra Amusement Water Park,Agra,amusement,27.14177,77.86245,7.0,1100,4.5,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+321,Agra Amusement Theme Park,Agra,amusement,27.31233,77.88828,3.5,1089,4.7,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+322,Agra Amusement Fun City,Agra,amusement,27.15321,78.08181,3.5,2872,4.3,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+323,Agra Amusement Wonderland,Agra,amusement,27.18968,77.8848,5.0,1750,4.0,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+325,Agra Adventure Paragliding Spot,Agra,adventure,27.21658,78.05567,6.0,1493,4.6,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+326,Agra Adventure Trekking Trail,Agra,adventure,27.26543,77.87605,5.0,2313,4.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+327,Agra Adventure Zip Line,Agra,adventure,27.05991,78.11809,3.5,2512,4.3,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+328,Agra Adventure Scuba Diving Club,Agra,adventure,27.3098,78.11259,3.5,1234,3.9,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+329,Agra Adventure Go-Karting Track,Agra,adventure,27.04376,77.89406,6.0,582,4.5,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+330,Agra Entertainment Trampoline Park,Agra,entertainment,27.04857,78.0923,4.0,1118,4.6,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+331,Agra Entertainment Go-Karting,Agra,entertainment,27.31502,78.13619,3.5,2234,4.1,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+332,Agra Entertainment Gaming Arcade,Agra,entertainment,27.25315,77.87411,6.0,2426,4.9,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+333,Agra Entertainment VR Arena,Agra,entertainment,27.04836,78.01195,7.0,2880,4.7,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+334,Agra Leisure Cultural Center,Agra,leisure,27.05179,77.93256,2.0,82,4.7,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+336,Agra Leisure Hangout Cafe,Agra,leisure,27.20531,78.09026,1.0,56,4.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+338,Hyderabad History Estate,Hyderabad,history,17.44222,78.63245,4.0,266,3.9,A magnificent historical landmark that offers a deep dive into the region's rich past.
+339,Hyderabad History Gateway,Hyderabad,history,17.50195,78.53049,5.0,297,4.6,A magnificent historical landmark that offers a deep dive into the region's rich past.
+340,Hyderabad History Memorial,Hyderabad,history,17.35322,78.38346,1.0,93,4.9,A magnificent historical landmark that offers a deep dive into the region's rich past.
+342,Hyderabad History Caves,Hyderabad,history,17.43989,78.54193,5.0,17,4.7,A magnificent historical landmark that offers a deep dive into the region's rich past.
+343,Hyderabad Nature Forest Reserve,Hyderabad,nature,17.50723,78.36391,4.0,27,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+344,Hyderabad Nature Lake,Hyderabad,nature,17.37245,78.40003,3.5,242,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+345,Hyderabad Nature Sunset Point,Hyderabad,nature,17.51757,78.4487,6.0,219,4.9,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+347,Hyderabad Nature Valley,Hyderabad,nature,17.39554,78.48379,4.0,268,3.9,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+348,Hyderabad Nature National Park,Hyderabad,nature,17.51745,78.40009,5.0,133,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+349,Hyderabad Spiritual Ashram,Hyderabad,spiritual,17.32952,78.60122,3.0,251,4.3,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+350,Hyderabad Spiritual Math,Hyderabad,spiritual,17.26808,78.49433,1.0,90,4.5,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+352,Hyderabad Spiritual Gurudwara,Hyderabad,spiritual,17.45662,78.47082,5.0,31,4.0,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+353,Hyderabad Spiritual Temple,Hyderabad,spiritual,17.33789,78.60211,4.0,43,4.3,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+354,Hyderabad Spiritual Shrine,Hyderabad,spiritual,17.4159,78.41844,1.5,286,4.1,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+355,Hyderabad Shopping Haat,Hyderabad,shopping,17.45264,78.52384,4.0,2041,3.9,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+356,Hyderabad Shopping Arcade,Hyderabad,shopping,17.26899,78.59139,4.0,5679,4.1,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+357,Hyderabad Shopping Market,Hyderabad,shopping,17.24702,78.45849,5.0,1489,4.7,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+358,Hyderabad Shopping Street,Hyderabad,shopping,17.33514,78.53291,7.0,7283,3.9,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+359,Hyderabad Shopping Chowk,Hyderabad,shopping,17.36091,78.52038,4.0,6095,4.3,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+360,Hyderabad Food Cafe,Hyderabad,food,17.37301,78.39632,2.0,2148,4.0,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+361,Hyderabad Food Bistro,Hyderabad,food,17.3292,78.37289,5.0,320,4.5,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+362,Hyderabad Food Bakery,Hyderabad,food,17.31725,78.62824,2.0,883,4.2,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+363,Hyderabad Food Food Court,Hyderabad,food,17.28392,78.54314,3.0,621,3.8,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+364,Hyderabad Food Brewery,Hyderabad,food,17.52162,78.33951,2.0,1566,4.9,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+366,Hyderabad Amusement Snow World,Hyderabad,amusement,17.28029,78.49272,4.0,1591,4.3,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+367,Hyderabad Amusement Water Park,Hyderabad,amusement,17.38791,78.46974,5.0,2971,4.6,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+369,Hyderabad Amusement Theme Park,Hyderabad,amusement,17.36099,78.36635,5.0,2300,4.5,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+372,Hyderabad Adventure Go-Karting Track,Hyderabad,adventure,17.52144,78.35438,7.0,1172,4.9,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+373,Hyderabad Adventure Zip Line,Hyderabad,adventure,17.23642,78.57465,3.5,1331,4.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+374,Hyderabad Adventure Trekking Trail,Hyderabad,adventure,17.39628,78.63601,7.0,1389,4.3,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+375,Hyderabad Adventure Camp,Hyderabad,adventure,17.3542,78.34089,5.0,2236,4.7,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+377,Hyderabad Entertainment Playzone,Hyderabad,entertainment,17.48486,78.5349,5.0,1064,4.2,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+378,Hyderabad Entertainment Mystery Escape Room,Hyderabad,entertainment,17.2809,78.38178,3.0,2226,3.9,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+380,Hyderabad Entertainment Trampoline Park,Hyderabad,entertainment,17.41453,78.58564,6.0,2280,4.6,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+381,Hyderabad Leisure City Park,Hyderabad,leisure,17.41837,78.59534,5.0,228,5.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+383,Hyderabad Leisure Cultural Center,Hyderabad,leisure,17.33745,78.35557,3.0,47,4.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+385,Hyderabad Leisure Hangout Cafe,Hyderabad,leisure,17.48566,78.42823,4.0,63,4.2,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+386,Pune History Tomb,Pune,history,18.48468,73.95159,1.5,103,4.1,A magnificent historical landmark that offers a deep dive into the region's rich past.
+389,Pune History Museum,Pune,history,18.39551,73.72087,4.0,22,4.6,A magnificent historical landmark that offers a deep dive into the region's rich past.
+390,Pune Nature Lake,Pune,nature,18.58521,73.99674,5.0,228,4.8,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+391,Pune Nature Beach,Pune,nature,18.62743,73.88553,3.0,164,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+392,Pune Nature Valley,Pune,nature,18.45917,73.84862,3.0,223,4.0,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+393,Pune Nature National Park,Pune,nature,18.53429,73.73099,6.0,157,4.1,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+396,Pune Spiritual Math,Pune,spiritual,18.54148,73.75577,1.0,241,4.8,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+397,Pune Spiritual Pagoda,Pune,spiritual,18.38803,73.95861,4.0,36,4.2,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+399,Pune Spiritual Gurudwara,Pune,spiritual,18.51572,73.82231,4.0,218,4.9,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+402,Pune Shopping Chowk,Pune,shopping,18.63227,73.7148,5.0,3380,4.1,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+404,Pune Shopping Flea Market,Pune,shopping,18.50144,73.77833,4.0,3433,4.8,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+405,Pune Shopping Arcade,Pune,shopping,18.56362,73.73442,6.0,5740,4.8,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+407,Pune Shopping Bazaar,Pune,shopping,18.47295,73.75666,5.0,1203,4.2,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+408,Pune Food Brewery,Pune,food,18.50223,73.7106,2.0,286,4.4,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+409,Pune Food Dhaba,Pune,food,18.39095,73.76029,1.5,2379,4.4,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+410,Pune Food Eatery,Pune,food,18.57227,73.79161,4.0,2284,4.5,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+411,Pune Food Cafe,Pune,food,18.62388,73.76658,1.0,1277,5.0,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+412,Pune Amusement Theme Park,Pune,amusement,18.38483,73.87573,6.0,2441,4.8,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+413,Pune Amusement Wonderland,Pune,amusement,18.58169,73.86889,6.0,2598,4.2,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+415,Pune Amusement Snow World,Pune,amusement,18.59758,73.87164,7.0,1874,4.0,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+417,Pune Adventure Bungee Jump,Pune,adventure,18.64437,73.7389,4.0,2968,4.7,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+419,Pune Adventure Go-Karting Track,Pune,adventure,18.37893,73.71746,7.0,623,4.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+420,Pune Adventure Paragliding Spot,Pune,adventure,18.4077,73.84065,6.0,2116,4.5,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+423,Pune Entertainment Playzone,Pune,entertainment,18.66446,73.81251,6.0,2572,4.7,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+424,Pune Entertainment Go-Karting,Pune,entertainment,18.5225,73.98991,7.0,2484,4.1,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+425,Pune Entertainment Trampoline Park,Pune,entertainment,18.45433,73.76447,7.0,1796,4.4,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+426,Pune Entertainment Gaming Arcade,Pune,entertainment,18.66555,73.8999,6.0,2123,4.6,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+427,Pune Leisure Drive-in Cinema,Pune,leisure,18.66536,73.85387,2.0,134,4.7,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+428,Pune Leisure Cultural Center,Pune,leisure,18.49649,73.95138,2.0,161,4.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+430,Pune Leisure Rooftop Lounge,Pune,leisure,18.61763,73.90957,1.0,10,3.8,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+431,Goa History Monument,Goa,history,15.3369,73.99986,3.0,53,4.1,A magnificent historical landmark that offers a deep dive into the region's rich past.
+432,Goa History Tomb,Goa,history,15.42912,74.09798,4.0,236,4.8,A magnificent historical landmark that offers a deep dive into the region's rich past.
+433,Goa History Heritage Village,Goa,history,15.3066,74.10577,3.0,211,4.8,A magnificent historical landmark that offers a deep dive into the region's rich past.
+434,Goa History Museum,Goa,history,15.26533,74.03711,1.5,174,4.5,A magnificent historical landmark that offers a deep dive into the region's rich past.
+435,Goa History Estate,Goa,history,15.18779,74.03892,1.5,134,4.4,A magnificent historical landmark that offers a deep dive into the region's rich past.
+436,Goa Nature Waterfall,Goa,nature,15.23768,74.10625,5.0,63,4.3,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+437,Goa Nature Bird Sanctuary,Goa,nature,15.18449,74.24259,3.0,231,4.9,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+439,Goa Nature Forest Reserve,Goa,nature,15.32357,74.09645,5.0,16,4.8,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+442,Goa Spiritual Shrine,Goa,spiritual,15.29361,73.98204,5.0,2,4.9,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+443,Goa Spiritual Pagoda,Goa,spiritual,15.2479,74.03457,2.0,60,4.4,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+446,Goa Spiritual Mosque,Goa,spiritual,15.40406,74.06338,4.0,224,5.0,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+448,Goa Shopping Boutique Alley,Goa,shopping,15.22308,74.14683,3.0,3222,4.8,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+451,Goa Shopping Chowk,Goa,shopping,15.19846,74.2195,5.0,7391,4.3,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+452,Goa Food Eatery,Goa,food,15.38606,74.18863,1.5,1648,4.9,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+453,Goa Food Bakery,Goa,food,15.29347,74.02837,5.0,1638,4.1,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+454,Goa Food Food Court,Goa,food,15.22059,73.99478,3.0,1678,3.9,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+455,Goa Food Restaurant,Goa,food,15.37211,74.02027,1.0,1868,4.1,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+456,Goa Food Food Street,Goa,food,15.24409,74.02327,2.0,1021,4.2,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+457,Goa Amusement Theme Park,Goa,amusement,15.35286,73.99256,3.5,2026,4.8,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+458,Goa Amusement Water Park,Goa,amusement,15.151,74.21496,6.0,2680,4.7,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+461,Goa Amusement Wonderland,Goa,amusement,15.16206,74.1797,3.5,2296,4.1,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+462,Goa Adventure Camp,Goa,adventure,15.28284,74.00725,3.0,2738,4.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+463,Goa Adventure Trekking Trail,Goa,adventure,15.22652,74.12267,7.0,840,4.7,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+465,Goa Adventure Bungee Jump,Goa,adventure,15.29375,74.11321,4.0,1606,4.6,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+466,Goa Entertainment Go-Karting,Goa,entertainment,15.32081,74.24352,6.0,2664,4.2,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+467,Goa Entertainment Mystery Escape Room,Goa,entertainment,15.28294,74.12352,3.0,2056,3.9,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+468,Goa Entertainment Laser Tag,Goa,entertainment,15.1542,74.23395,5.0,1896,4.0,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+469,Goa Entertainment VR Arena,Goa,entertainment,15.15392,74.26726,3.0,2121,4.0,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+470,Goa Leisure Hangout Cafe,Goa,leisure,15.19873,74.07863,4.0,7,4.1,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+471,Goa Leisure City Park,Goa,leisure,15.3652,74.08067,1.5,183,4.6,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+472,Goa Leisure Rooftop Lounge,Goa,leisure,15.30921,74.12976,5.0,52,3.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+473,Goa Leisure Drive-in Cinema,Goa,leisure,15.34908,74.06136,1.5,82,3.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+475,Goa Leisure Cultural Center,Goa,leisure,15.24542,74.01233,5.0,75,4.1,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+476,Kochi History Fort,Kochi,history,10.02856,76.1979,1.5,227,3.9,A magnificent historical landmark that offers a deep dive into the region's rich past.
+477,Kochi History Palace,Kochi,history,9.93463,76.31934,5.0,286,4.3,A magnificent historical landmark that offers a deep dive into the region's rich past.
+478,Kochi History Tomb,Kochi,history,10.04247,76.1652,2.0,125,3.8,A magnificent historical landmark that offers a deep dive into the region's rich past.
+479,Kochi History Estate,Kochi,history,10.0246,76.21977,4.0,199,3.8,A magnificent historical landmark that offers a deep dive into the region's rich past.
+481,Kochi Nature Lake,Kochi,nature,10.06306,76.13667,3.5,295,4.7,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+482,Kochi Nature Sunset Point,Kochi,nature,9.7925,76.25919,3.0,258,4.4,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+484,Kochi Nature Botanical Garden,Kochi,nature,9.79335,76.14926,3.0,175,4.8,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+485,Kochi Spiritual Ashram,Kochi,spiritual,9.91572,76.16449,4.0,239,4.7,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+486,Kochi Spiritual Shrine,Kochi,spiritual,9.92291,76.30262,2.0,89,4.2,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+488,Kochi Spiritual Mosque,Kochi,spiritual,9.95917,76.31848,3.0,221,5.0,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+489,Kochi Shopping Haat,Kochi,shopping,9.8044,76.37778,4.0,4278,4.3,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+491,Kochi Shopping Bazaar,Kochi,shopping,9.87375,76.31191,7.0,4709,4.3,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+492,Kochi Shopping Street,Kochi,shopping,10.05871,76.30686,7.0,5372,4.0,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+493,Kochi Food Food Street,Kochi,food,9.89258,76.41374,4.0,621,4.8,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+494,Kochi Food Eatery,Kochi,food,9.84692,76.20967,3.0,392,4.7,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+497,Kochi Amusement Fun City,Kochi,amusement,9.80093,76.39704,6.0,2270,4.9,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+498,Kochi Amusement Theme Park,Kochi,amusement,10.00539,76.34619,7.0,1791,3.9,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+501,Kochi Amusement Snow World,Kochi,amusement,10.00821,76.25652,4.0,596,3.8,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+502,Kochi Amusement Water Park,Kochi,amusement,10.05351,76.12582,3.5,1178,4.7,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+503,Kochi Adventure Zip Line,Kochi,adventure,9.81691,76.37711,3.0,1657,3.9,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+504,Kochi Adventure Paragliding Spot,Kochi,adventure,9.80828,76.29376,6.0,2603,4.2,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+507,Kochi Adventure Trekking Trail,Kochi,adventure,10.02918,76.31519,6.0,1232,5.0,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+508,Kochi Entertainment Trampoline Park,Kochi,entertainment,9.99034,76.27299,5.0,2985,4.4,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+509,Kochi Entertainment Go-Karting,Kochi,entertainment,10.0121,76.20929,7.0,2811,4.7,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+510,Kochi Entertainment Bowling Alley,Kochi,entertainment,9.90588,76.27675,6.0,1391,4.9,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+512,Kochi Entertainment VR Arena,Kochi,entertainment,9.79257,76.30205,6.0,2926,4.2,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+513,Kochi Entertainment Mystery Escape Room,Kochi,entertainment,9.85053,76.25622,3.0,1868,4.2,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+514,Kochi Leisure Promenade,Kochi,leisure,9.93337,76.18106,5.0,157,4.2,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+515,Kochi Leisure Marina,Kochi,leisure,9.79424,76.35649,5.0,175,3.9,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+516,Kochi Leisure Hangout Cafe,Kochi,leisure,9.79612,76.14573,1.0,152,4.8,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+517,Kochi Leisure Cultural Center,Kochi,leisure,9.87468,76.23776,3.0,132,4.5,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+518,Varanasi History Caves,Varanasi,history,25.36707,83.09994,3.0,103,3.8,A magnificent historical landmark that offers a deep dive into the region's rich past.
+519,Varanasi History Fort,Varanasi,history,25.38759,83.07072,3.0,154,4.3,A magnificent historical landmark that offers a deep dive into the region's rich past.
+520,Varanasi History Tomb,Varanasi,history,25.31753,82.97854,2.0,253,4.2,A magnificent historical landmark that offers a deep dive into the region's rich past.
+521,Varanasi History Ruins,Varanasi,history,25.28681,83.00891,4.0,49,4.0,A magnificent historical landmark that offers a deep dive into the region's rich past.
+522,Varanasi History Monument,Varanasi,history,25.46195,83.00712,1.0,208,4.2,A magnificent historical landmark that offers a deep dive into the region's rich past.
+523,Varanasi History Heritage Village,Varanasi,history,25.17384,82.93631,2.0,154,4.4,A magnificent historical landmark that offers a deep dive into the region's rich past.
+524,Varanasi Nature Sunset Point,Varanasi,nature,25.38668,83.0093,6.0,151,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+525,Varanasi Nature Botanical Garden,Varanasi,nature,25.20669,83.10598,4.0,143,4.5,Escape the hustle and bustle at this beautiful natural retreat perfect for relaxation.
+529,Varanasi Spiritual Mosque,Varanasi,spiritual,25.29024,82.8955,4.0,157,4.3,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+530,Varanasi Spiritual Pagoda,Varanasi,spiritual,25.18722,83.02649,1.0,291,4.9,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+532,Varanasi Spiritual Shrine,Varanasi,spiritual,25.44512,83.00465,3.0,47,4.5,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+533,Varanasi Spiritual Ashram,Varanasi,spiritual,25.23133,83.01276,5.0,148,4.9,Find peace and tranquility at this revered spiritual site known for its serene atmosphere.
+534,Varanasi Shopping Mall,Varanasi,shopping,25.34717,82.91944,4.0,6347,4.7,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+535,Varanasi Shopping Market,Varanasi,shopping,25.32845,83.11727,6.0,5999,4.2,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+537,Varanasi Shopping Arcade,Varanasi,shopping,25.44605,82.92196,5.0,3984,4.7,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+539,Varanasi Shopping Bazaar,Varanasi,shopping,25.28731,83.01867,5.0,1296,3.9,Shop till you drop at this vibrant area offering a variety of local goods and souvenirs.
+540,Varanasi Food Cafe,Varanasi,food,25.29833,82.89737,2.0,1300,4.3,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+541,Varanasi Food Dhaba,Varanasi,food,25.44822,82.84554,1.5,470,4.6,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+542,Varanasi Food Eatery,Varanasi,food,25.24956,82.85074,5.0,1961,4.4,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+543,Varanasi Food Restaurant,Varanasi,food,25.27143,83.12112,1.5,950,4.6,Indulge in mouth-watering local delicacies at this must-visit destination for any food lover.
+544,Varanasi Amusement Snow World,Varanasi,amusement,25.23584,83.06269,4.0,1820,4.1,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+545,Varanasi Amusement Wonderland,Varanasi,amusement,25.26931,82.90292,6.0,2040,3.9,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+546,Varanasi Amusement Theme Park,Varanasi,amusement,25.31962,82.91783,4.0,1343,4.1,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+547,Varanasi Amusement Fun City,Varanasi,amusement,25.4071,82.85895,3.0,522,5.0,Experience thrills and non-stop fun at this highly-rated amusement and entertainment park.
+550,Varanasi Adventure Scuba Diving Club,Varanasi,adventure,25.31782,83.1163,7.0,2375,4.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+551,Varanasi Adventure Camp,Varanasi,adventure,25.25742,83.00121,6.0,2840,4.9,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+553,Varanasi Adventure Safari,Varanasi,adventure,25.38282,82.86162,3.0,1959,4.9,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+554,Varanasi Adventure Trekking Trail,Varanasi,adventure,25.33912,82.82474,5.0,2352,4.8,Get your adrenaline pumping with exciting activities and breathtaking outdoor adventures.
+555,Varanasi Entertainment Playzone,Varanasi,entertainment,25.4105,83.03783,6.0,2784,4.7,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+556,Varanasi Entertainment Trampoline Park,Varanasi,entertainment,25.18248,82.88016,4.0,2335,4.5,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+557,Varanasi Entertainment Laser Tag,Varanasi,entertainment,25.38023,83.08133,7.0,2990,4.2,"Dive into fun with games, VR, go-karts, and high-energy indoor activities perfect for friends and family."
+559,Varanasi Leisure Hangout Cafe,Varanasi,leisure,25.19887,82.91031,2.0,190,5.0,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+560,Varanasi Leisure Cultural Center,Varanasi,leisure,25.28305,82.99258,4.0,283,4.4,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+561,Varanasi Leisure Marina,Varanasi,leisure,25.21351,82.9495,2.0,128,4.2,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
+563,Varanasi Leisure Rooftop Lounge,Varanasi,leisure,25.36791,82.98084,3.0,82,4.7,"A perfect spot to chill, relax, and enjoy the local vibe at your own pace."
